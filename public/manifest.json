@@ -1,0 +1,17 @@
+{
+  "short_name": "Alchemist",
+  "name": "IELTS Alchemist",
+  "description": "An AI-powered English learning application to help users reach IELTS 7.5 level.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "display": "standalone",
+  "orientation": "portrait"
+}
